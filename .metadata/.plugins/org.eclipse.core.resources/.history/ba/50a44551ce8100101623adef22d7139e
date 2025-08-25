@@ -1,0 +1,55 @@
+#include <iostream>
+#include <string>
+#include <stdio.h>
+#include <limits>     // Required for cin.ignore()
+
+using namespace std;
+
+int main() {
+    //Declaring 3 integers
+	int integer1, integer2, integer3;
+
+	cout<<"Enter the first integer : ";
+    cin>> integer1;
+    cout<<""<<endl;
+
+	cout<<"Enter the second integer: ";
+    cin>> integer2;
+    cout<<""<<endl;
+
+	cout<<"Enter the third integer : ";
+    cin>> integer3;
+    cout<<""<<endl;
+
+    // Clear leftover newline in the buffer before for better memory management.
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
+    //Declaring an integer pointer for each variable for better Dynamic memory management.
+    int *ptr1 = new int;     //The "new" keyword help to allocate memory slots in the temporary accumulated memory (heap)
+    int *ptr2 = new int;
+    int *ptr3 = new int;
+
+    //To display the contents of variables
+    cout<<"Displaying the integer variables numerical values:"<<endl;
+    cout<<"The numerical value of first integer  is: "<<integer1<<endl;
+    cout<<"The numerical value of second integer is: "<<integer2<<endl;
+    cout<<"The numerical value of third integer  is: "<<integer1<<endl;
+
+    cout<<""<<endl;
+    //To display the numerical values of pointers, will need to assign the declared variables first to pointers
+
+    *ptr1 = integer1;
+    *ptr2 = integer2;
+    *ptr3 = integer3;
+
+    //To display the contents of pointers (AKA the contents of dynamic allocated memory)
+    cout<<"Displaying pointers numerical values in the allocated dynamic memory:"<<endl;
+    cout<<"The numerical value of the first  pointer is: "<<*ptr1<<" and its current dynamic add is: "<< &integer1 <<endl;
+    cout<<"The numerical value of the second pointer is: "<<*ptr2<<" and its current dynamic add is: "<< &integer2 <<endl;
+    cout<<"The numerical value of the third  pointer is: "<<*ptr3<<" and its current dynamic add is: "<< ptr3 <<endl;
+
+
+
+
+	return 0;
+} //End of main function

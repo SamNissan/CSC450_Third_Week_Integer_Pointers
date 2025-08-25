@@ -1,0 +1,32 @@
+#include <iostream>
+#include <string>
+#include <stdio.h>
+#include <limits>     // Required for cin.ignore()
+
+using namespace std;
+
+int main() {
+    //Declaring 3 integers
+	int integer1, integer2, integer3;
+
+	cout<<"Enter the first integer: ";
+    cin>> integer1;
+    cout<<""<<endl;
+
+	cout<<"Enter the second integer: ";
+    cin>> integer2;
+    cout<<""<<endl;
+
+	cout<<"Enter the third integer: ";
+    cin>> integer3;
+    cout<<""<<endl;
+
+    // Clear leftover newline in the buffer before for better memory management.
+    cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
+
+
+
+
+	return 0;
+} //End of main function

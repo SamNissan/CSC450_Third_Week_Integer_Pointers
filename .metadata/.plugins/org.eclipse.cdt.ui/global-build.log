@@ -1,0 +1,238 @@
+08:08:48 **** Rebuild of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+..\main.cpp(17): error C2065: 'retrun': undeclared identifier
+..\main.cpp(17): error C2143: syntax error: missing ';' before 'constant'
+08:10:46 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+08:13:08 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+08:25:18 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+08:57:12 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+..\main.cpp(39): error C2440: '=': cannot convert from 'int *' to 'int'
+..\main.cpp(39): note: There is no context in which this conversion is possible
+..\main.cpp(40): error C2440: '=': cannot convert from 'int *' to 'int'
+..\main.cpp(40): note: There is no context in which this conversion is possible
+..\main.cpp(41): error C2440: '=': cannot convert from 'int *' to 'int'
+..\main.cpp(41): note: There is no context in which this conversion is possible
+08:58:32 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:02:57 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:03:35 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:05:14 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:08:16 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:10:13 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:10:49 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:12:37 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:15:56 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:16:42 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:17:17 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:18:46 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:20:26 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+09:29:37 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+09:49:15 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+11:10:15 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+11:30:36 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+..\main.cpp(63): error C2043: illegal break
+11:31:06 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+11:32:17 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+11:33:31 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+..\main.cpp(45): error C2297: '<<': illegal, right operand has type 'const char [48]'
+11:33:49 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+..\main.cpp(45): error C2297: '<<': illegal, right operand has type 'const char [48]'
+11:34:27 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+11:45:07 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+11:51:25 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+11:51:47 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+12:03:17 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+12:10:47 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+12:17:05 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+..\main.cpp(90): error C2228: left of '.what' must have class/struct/union
+..\main.cpp(90): note: type is 'int'
+12:18:09 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+12:19:54 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+LINK : fatal error LNK1168: cannot open IntegerPointers.exe for writing
+12:20:50 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+LINK : fatal error LNK1168: cannot open IntegerPointers.exe for writing
+12:21:15 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+LINK : fatal error LNK1168: cannot open IntegerPointers.exe for writing
+12:21:33 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+LINK : fatal error LNK1168: cannot open IntegerPointers.exe for writing
+12:21:54 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+LINK : fatal error LNK1168: cannot open IntegerPointers.exe for writing
+12:22:53 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+cl /c /EHs /MD /Zi /nologo /Fomain.obj "..\\main.cpp" 
+main.cpp
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+LINK : fatal error LNK1168: cannot open IntegerPointers.exe for writing
+12:24:56 **** Incremental Build of configuration Debug for project IntegerPointers ****
+Info: Internal Builder is used for build
+link /debug /nologo /OUT:IntegerPointers.exe main.obj 
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
+Info: Nothing to build for IntegerPointers
